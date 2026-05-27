@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More on CSS Selectors</title>
+    <style>
+        /* .box:first-child{ 
+            background-color: brown;
+        }*/
+        /* .box::first-line{
+            color: yellowgreen;
+        } */
+         /* .boxes *{
+            color: darkblue;
+            border: 2px solid black;
+         } */
+        /* p,a,box, [data-color="primary"]{
+            margin-top: 45px;
+         } */
+         /* .box:nth-child(odd){
+            background-color: blue;
+         } */
+          /* .box:nth-child(1){
+            background-color: red;
+          } */
+        .boxes::before{
+            content: "Harry is good.";
+            color: blue;
+        }
+        .boxes::after{
+            content: "Sigma course is also good";
+            color: red;
+        }
+        ::selection{
+            background-color: black;
+            color: aqua;
+        }
+        .box::first-letter{
+            color: peru;
+        }
+        input::placeholder{
+            color: rgb(117, 117, 161);
+        }
+    </style>
+</head>
+<body>
+    <div class="boxes">
+        <div data-color="primary" class="box">Hey I am first box.</div>
+        <div class="box">Hey I am box.</div>
+        <div class="box">Hey I am box.</div>
+        <input type="text" placeholder="type your name here">
+    </div>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card</title>
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: grey;
+        }
+
+        .card {
+            border: 2px solid black;
+            height: 700px;
+            width: 380px;
+            background-color: white;
+            position: absolute;
+            border-radius: 8px;
+        }
+
+        .image img {
+            border: 2px solid dimgray;
+            border-radius: 8px;
+            margin: 3px;
+            padding: 3px;
+            position: absolute;
+            width: 365px;
+            height: 400px;
+        }
+
+        .Abc {
+            padding: 0 34px 0 34px;
+        }
+
+        .Abc span {
+            position: relative;
+            top: 440px;
+            border: 1px solid grey;
+            margin: 6px;
+            padding: 1px 4px;
+            border-radius: 19px;
+            font-size: 17px;
+            font-family: 'Baloo Bhai 2', sans-serif;
+        }
+
+        .content {
+            position: absolute;
+            top: 460px;
+            margin: 7px;
+            font-size: 13px;
+            font-family: 'Poppins', sans-serif;
+        }
+        .content p{
+            font-size: 18px;
+            color: grey;
+        }
+
+        .button {
+            position: absolute;
+            top: 650px;
+            left: 150px;
+            text-align: center;
+            height: 1.8em;
+            width: 6em;
+            border-radius: 9px;
+            color: rgb(89, 89, 181);
+            background-color: rgb(216, 225, 229);
+        }
+        .button:hover{
+            background-color: white;
+            color: skyblue;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Card.png is a file which contains a card Image. write html and css code to design this card -->
+    <div class="card">
+        <div class="image"><img src="card.jpeg" alt="image"> </div>
+        <div class="Abc">
+            <span>Nature</span>
+            <span>Lake</span>
+        </div>
+        <div class="content">
+            <h1>Lago di Baries</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse et recusandae facilis blanditiis amet nobis
+            rem sit totam vitae delectus! Nihil qui minus optio. Officia id repellendus ex voluptatibus saepe?</p>
+        </div>
+        <div class="button">
+            <span> Read More </span>
+        </div>
+    </div>
+</body>
+
+</html>
